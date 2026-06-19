@@ -1,0 +1,1 @@
+write in terminal:python3 web ddoser 1781.py
